@@ -1,0 +1,7 @@
+{
+  "name": "Lumina: Your AI Personal Tutor",
+  "description": "A personalized learning platform that transforms complex subjects into achievable journeys with tailored roadmaps, visual aids, and audio lessons.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
